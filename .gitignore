@@ -1,0 +1,4 @@
+audit_history.db
+__pycache__/
+.venv/
+.vscode/
